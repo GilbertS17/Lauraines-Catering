@@ -2,155 +2,84 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Lauraine's Catering</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Lauraine's Catering | Menu</title>
+    <meta name="description" content="Homemade Lebanese catering: pastries, mains and salads. See the menu, build your order and send it on WhatsApp." />
+    <meta name="theme-color" content="#0f2c20" />
+    <link rel="icon" href="img/ball-red.webp" type="image/webp" />
     <link rel="stylesheet" href="style.css" />
   </head>
-  <body>
-    <header>
-      <h1>Lauraine's Catering</h1>
-      <p>Delicious homemade catering for every occasion!</p>
+  <body class="christmas">
+    <canvas id="snow" class="xmas" aria-hidden="true"></canvas>
+
+    <header class="hero">
+      <div class="ball ball-gold xmas" aria-hidden="true"><img src="img/ball-gold.webp" width="172" height="204" alt="" /></div>
+      <div class="ball ball-red xmas" aria-hidden="true"><img src="img/ball-red.webp" width="195" height="227" alt="" /></div>
+      <div class="santa" aria-hidden="true">
+        <img class="xmas" src="img/santa.webp" width="1424" height="480" alt="" />
+        <svg viewBox="0 0 1424 480" preserveAspectRatio="none">
+          <path class="crest" d="M40 480 L52 461 L64 443 L76 427 L88 414 L100 403 L112 394 L124 385 L136 377 L148 371 L160 366 L172 362 L184 358 L196 354 L208 350 L220 347 L232 344 L244 342 L256 339 L268 338 L280 337 L292 336 L304 335 L316 335 L328 335 L340 334 L352 334 L364 334 L376 333 L388 333 L400 333 L412 332 L424 332 L436 332 L448 332 L460 331 L472 331 L484 331 L496 331 L508 331 L520 331 L532 331 L544 330 L556 330 L568 330 L580 330 L592 330 L604 330 L616 330 L628 330 L640 330 L652 330 L664 330 L676 330 L688 330 L700 330 L712 331 L724 331 L736 331 L748 331 L760 332 L772 332 L784 332 L796 332 L808 333 L820 333 L832 334 L844 334 L856 335 L868 335 L880 335 L892 336 L904 336 L916 337 L928 338 L940 338 L952 339 L964 339 L976 340 L988 340 L1000 341 L1012 342 L1024 342 L1036 343 L1048 344 L1060 345 L1072 347 L1084 348 L1096 349 L1108 351 L1120 352 L1132 354 L1144 356 L1156 358 L1168 360 L1180 363 L1192 365 L1204 368 L1216 371 L1228 374 L1240 376 L1252 379 L1264 382 L1276 385 L1288 388 L1300 391 L1312 395 L1324 398 L1336 402 L1348 406 L1360 410 L1372 415 L1384 420 L1396 425 L1408 431 L1420 436 L1432 442 L1444 448 L1456 454 L1468 461 L1480 468 L1492 475 V484 H40Z" />
+          <path class="drift xmas" d="M40 468.4 L52 448.7 L64 430.8 L76 415.2 L88 402.8 L100 393.0 L112 384.2 L124 376.5 L136 369.9 L148 364.3 L160 359.8 L172 355.8 L184 351.6 L196 347.4 L208 343.2 L220 339.0 L232 335.1 L244 331.6 L256 328.6 L268 326.3 L280 324.7 L292 323.9 L304 323.7 L316 323.8 L328 324.1 L340 324.6 L352 325.2 L364 325.8 L376 326.3 L388 326.6 L400 326.6 L412 326.4 L424 325.8 L436 325.0 L448 324.0 L460 322.9 L472 321.7 L484 320.6 L496 319.7 L508 319.0 L520 318.6 L532 318.6 L544 318.9 L556 319.4 L568 320.2 L580 321.1 L592 322.0 L604 322.8 L616 323.4 L628 323.9 L640 324.0 L652 323.8 L664 323.4 L676 322.8 L688 322.0 L700 321.2 L712 320.4 L724 319.8 L736 319.4 L748 319.3 L760 319.5 L772 320.1 L784 321.0 L796 322.1 L808 323.4 L820 324.8 L832 326.1 L844 327.3 L856 328.3 L868 329.0 L880 329.4 L892 329.5 L904 329.4 L916 329.1 L928 328.7 L940 328.3 L952 328.0 L964 327.8 L976 328.0 L988 328.4 L1000 329.2 L1012 330.3 L1024 331.7 L1036 333.5 L1048 335.4 L1060 337.5 L1072 339.4 L1084 341.3 L1096 343.0 L1108 344.5 L1120 345.7 L1132 346.9 L1144 348.0 L1156 349.3 L1168 350.7 L1180 352.3 L1192 354.2 L1204 356.3 L1216 358.8 L1228 361.6 L1240 364.7 L1252 368.1 L1264 371.8 L1276 375.7 L1288 379.7 L1300 383.8 L1312 387.9 L1324 392.0 L1336 395.9 L1348 399.9 L1360 403.9 L1372 407.9 L1384 411.9 L1396 416.1 L1408 420.5 L1420 425.1 L1432 430.2 L1444 435.9 L1456 442.3 L1468 449.2 L1480 456.7 L1492 464.6 Q1477 507 1454 458 Q1437 499 1420 441 Q1383 447 1346 410 Q1329 417 1312 400 Q1295 444 1278 390 Q1248 395 1218 376 Q1195 407 1172 366 Q1142 382 1112 356 Q1095 390 1078 352 Q1055 362 1032 348 Q1002 382 972 345 Q949 366 926 342 Q896 377 866 340 Q836 351 806 338 Q776 386 746 336 Q723 358 700 335 Q677 385 654 335 Q624 347 594 335 Q564 347 534 335 Q504 372 474 336 Q451 386 428 337 Q391 374 354 339 Q317 389 280 342 Q257 366 234 349 Q204 392 174 366 Q157 384 140 380 Q123 440 106 403 Q76 481 46 475 Q43 502 40 485Z" />
+        </svg>
+        <img class="xmas hands" src="img/santa-hands.webp" width="1424" height="480" alt="" />
+      </div>
     </header>
-    <nav>
-      <a href="#menu">Menu</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
 
-    <section class="hero">
-      <h2>Welcome to Lauraine's Furn</h2>
-      <p>Where taste meets tradition.</p>
-    </section>
+    <main class="board">
+      <div class="title">
+        <p class="brand">Lauraine's Catering</p>
+        <h1 id="title"><span>Christmas</span> <span>Menu</span></h1>
+        <p class="tagline">Delicious homemade catering for every occasion</p>
+      </div>
 
-    <section id="menu" class="menu">
-      <h3>Menu</h3>
-      <h4 class="sub-title">12 Pieces</h4>
-      <div class="menu-item">
-        <p>Lahm b Ajin</p>
-        <p>$4.00</p>
-      </div>
-      <div class="menu-item">
-        <p>Zaatar</p>
-        <p>$3.50</p>
-      </div>
-      <div class="menu-item">
-        <p>Rkakat</p>
-        <p>$5.50</p>
-      </div>
-      <div class="menu-item">
-        <p>Sambusik</p>
-        <p>$4.00</p>
-      </div>
-      <div class="menu-item">
-        <p>Kbakib Lahmeh</p>
-        <p>$5.00</p>
-      </div>
-      <div class="menu-item">
-        <p>kbabik Sadah</p>
-        <p>$4.00</p>
-      </div>
-      <div class="menu-item">
-        <p>Mankoush Jebne</p>
-        <p>$5.50</p>
-      </div>
-      <div class="menu-item">
-        <p>Pizza</p>
-        <p>$4.50</p>
-      </div>
-      <div class="menu-item">
-        <p>Hotdog</p>
-        <p>$4.50</p>
-      </div>
-      <div class="menu-item">
-        <p>Ftayer Sbenigh</p>
-        <p>$3.50</p>
-      </div>
-      <div class="menu-item">
-        <p>Shawarma Djej</p>
-        <p>$6.00</p>
-      </div>
-      <div class="menu-item">
-        <p>Mini Burger</p>
-        <p>$12.00</p>
-      </div>
-      <div class="menu-item">
-        <p>Sheesh Barak (100 pieces)</p>
-        <p>$5.00</p>
-      </div>
-      <div class="menu-item">
-        <p>Eres Lahme (per piece)</p>
-        <p>$4.00</p>
-      </div>
-      <div class="menu-item">
-        <p>Eres Dehne (per piece)</p>
-        <p>$3.00</p>
-      </div>
-      <div class="menu-item">
-        <p>Warak Einab b khedra matboukh (1 kg)</p>
-        <p>$20.00</p>
-      </div>
-      <div class="menu-item">
-        <p>Warak Einab b lahme matboukh (1 kg)</p>
-        <p>$30.00</p>
-      </div>
-      <div class="menu-item">
-        <p>Rechaud Rosto Djej + Purée + Sauté Salade</p>
-        <p>$50.00</p>
-      </div>
-      <div class="menu-item">
-        <p>Rechaud Rez aa Lahmeh (2 kg)</p>
-        <p>$150.00</p>
-      </div>
-      <div class="menu-item">
-        <p>Rechaud Rez aa Lahmeh (1 kg)</p>
-        <p>$75.00</p>
-      </div>
-      <div class="menu-item">
-        <p>Rechaud Rez aa Djej (1 kg)</p>
-        <p>$60.00</p>
-      </div>
-      <div class="menu-item">
-        <p>Rechaud Rez aa Djej (2 kg)</p>
-        <p>$110.00</p>
-      </div>
-      <div class="menu-item">
-        <p>Rechaud Fettuccine (30 persons)</p>
-        <p>$90.00</p>
-      </div>
-      <div class="menu-item">
-        <p>Rechaud Fettuccine (10 persons)</p>
-        <p>$40.00</p>
-      </div>
-      <div class="menu-item">
-        <p>Jat Pasta with Crab (15 persons)</p>
-        <p>$40.00</p>
-      </div>
-      <div class="menu-item">
-        <p>Jat Fattoush (15 persons)</p>
-        <p>$30.00</p>
-      </div>
-      <div class="menu-item">
-        <p>Jat Caesar salad (15 persons)</p>
-        <p>$30.00</p>
-      </div>
-    </section>
+      <nav class="tabs" aria-label="Menu sections" id="tabs"></nav>
 
-    <section id="about">
-      <h3>About Us</h3>
-      <p>
-        Lauraine has been serving delicious homemade catering since 2010.
-        Whether you're hosting a party or craving a snack, we have you covered!
-      </p>
-    </section>
+      <!-- Dishes are filled in from menu.js -->
+      <div id="menu"></div>
+      <noscript><p class="note">Please turn on JavaScript to see the menu, or call +961 70 149 288.</p></noscript>
 
-    <section id="contact">
-      <h3>Contact Us</h3>
-      <p>Email: gilbertsahyoun.business@gmail.com</p>
-      <p>Phone: +961 70149288</p>
-    </section>
+      <p class="greeting xmas"><span>Merry Christmas</span> <span>&amp; Happy Holidays!</span></p>
+    </main>
 
-    <footer>
-      <p>&copy; 2025 Lauraine's Catering. All Rights Reserved.</p>
+    <footer class="foot" id="contact">
+      <div>
+        <h2>About us</h2>
+        <p>Lauraine has been serving delicious homemade catering since 2010. Whether you're hosting a party or craving a snack, we have you covered!</p>
+      </div>
+      <div>
+        <h2>Contact us</h2>
+        <ul>
+          <li><a href="tel:+96170149288">+961 70 149 288</a></li>
+          <li><a href="https://wa.me/96170149288" target="_blank" rel="noopener">Message us on WhatsApp</a></li>
+          <li><a href="mailto:gilbertsahyoun.business@gmail.com">gilbertsahyoun.business@gmail.com</a></li>
+        </ul>
+      </div>
+      <p class="legal">&copy; <span id="year">2026</span> Lauraine's Catering. All rights reserved.</p>
     </footer>
+
+    <div class="bar" id="bar" hidden>
+      <p aria-live="polite"><span id="barCount"></span> <strong id="barTotal"></strong></p>
+      <button type="button" class="cta" id="review">Review order</button>
+    </div>
+
+    <dialog id="sheet" aria-labelledby="sheetTitle">
+      <form id="orderForm">
+        <div class="sheet-head">
+          <h2 id="sheetTitle">Your order</h2>
+          <button type="button" class="close" id="close" aria-label="Close">&times;</button>
+        </div>
+        <ul id="lines" class="lines"></ul>
+        <p class="total"><span>Total</span> <strong id="sheetTotal"></strong></p>
+        <label>Your name <input id="name" autocomplete="name" required /></label>
+        <label>Date needed <input id="date" type="date" required /></label>
+        <label>Notes (optional) <textarea id="notes" rows="2"></textarea></label>
+        <button class="cta wide" type="submit">Send on WhatsApp</button>
+        <p class="hint">WhatsApp opens with your order written out. Press send there to place it.</p>
+        <button type="button" class="clear" id="clear">Clear order</button>
+      </form>
+    </dialog>
+
+    <script src="menu.js"></script>
+    <script src="script.js"></script>
   </body>
 </html>
